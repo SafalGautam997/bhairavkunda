@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/static/css/main.793e56f0.css",
+    "main.js": "/static/js/main.ea5c5ea1.js",
+    "static/media/bhairavkunda.mp4": "/static/media/bhairavkunda.bfb3ce57476eeefdcbc1.mp4",
+    "static/media/banner.jpg": "/static/media/banner.ae1b3a6f691bb8e8622e.jpg",
+    "static/media/logo.png": "/static/media/logo.cbd2ab13f72365b5d5d2.png",
+    "index.html": "/index.html",
+    "main.793e56f0.css.map": "/static/css/main.793e56f0.css.map",
+    "main.ea5c5ea1.js.map": "/static/js/main.ea5c5ea1.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.793e56f0.css",
+    "static/js/main.ea5c5ea1.js"
+  ]
+}

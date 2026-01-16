@@ -1,0 +1,4 @@
+// Placeholder for logo.png
+// This file is just a note - please replace with actual logo.png image
+
+export default '';

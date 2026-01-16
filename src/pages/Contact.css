@@ -1,0 +1,395 @@
+.contact-page {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.page-header {
+  background: linear-gradient(
+    135deg,
+    var(--primary-dark) 0%,
+    var(--secondary-cyan) 100%
+  );
+  color: var(--white);
+  padding: 100px 50px 60px;
+  text-align: center;
+}
+
+.page-header h1 {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  letter-spacing: 3px;
+}
+
+.page-header p {
+  font-size: 1.3rem;
+  max-width: 800px;
+  margin: 0 auto;
+  font-style: italic;
+}
+
+.contact-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 50px 50px 80px;
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 80px;
+}
+
+.contact-info-section h2,
+.contact-form-section h2 {
+  font-size: 2.2rem;
+  color: var(--primary-blue);
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+.contact-info-section > p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--text-gray);
+  margin-bottom: 40px;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+}
+
+.contact-icon {
+  width: 60px;
+  height: 60px;
+  background-color: var(--accent-red);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+  color: var(--white);
+  flex-shrink: 0;
+}
+
+.contact-text h3 {
+  font-size: 1.3rem;
+  color: var(--primary-blue);
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.contact-text p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-gray);
+}
+
+/* Contact Form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 1rem;
+  color: var(--primary-blue);
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 15px;
+  font-size: 1rem;
+  font-family: "Lora", serif;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  background-color: var(--white);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--secondary-blue);
+  box-shadow: 0 0 0 3px rgba(0, 85, 164, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 150px;
+}
+
+.submit-button {
+  background-color: var(--accent-red);
+  color: var(--white);
+  border: none;
+  padding: 18px 40px;
+  font-size: 1.1rem;
+  font-family: "Lora", serif;
+  font-weight: 600;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 1px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+  align-self: flex-start;
+}
+
+.submit-button:hover {
+  background-color: #aa2222;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(204, 51, 51, 0.3);
+}
+
+/* Map Section */
+.map-section {
+  background-color: var(--light-gray);
+  padding: 80px 50px;
+  text-align: center;
+}
+
+.map-section h2 {
+  font-size: 2.5rem;
+  color: var(--primary-blue);
+  margin-bottom: 40px;
+  letter-spacing: 2px;
+}
+
+.map-placeholder {
+  max-width: 1000px;
+  margin: 0 auto;
+  height: 400px;
+  background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.map-icon {
+  font-size: 5rem;
+  color: var(--accent-red);
+  margin-bottom: 20px;
+}
+
+.map-placeholder p {
+  font-size: 1.3rem;
+  color: var(--primary-blue);
+  font-weight: 600;
+  margin: 5px 0;
+}
+
+.map-note {
+  font-size: 1rem !important;
+  font-style: italic;
+  font-weight: 400 !important;
+  color: var(--text-gray) !important;
+  margin-top: 10px !important;
+}
+
+@media screen and (max-width: 968px) {
+  .page-header {
+    padding: 80px 30px 60px;
+  }
+
+  .page-header h1 {
+    font-size: 2.5rem;
+  }
+
+  .contact-content {
+    grid-template-columns: 1fr;
+    padding: 60px 30px;
+    gap: 60px;
+  }
+
+  .map-section {
+    padding: 60px 30px;
+  }
+
+  .map-placeholder {
+    height: 350px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .page-header {
+    padding: 60px 20px 40px;
+  }
+
+  .page-header h1 {
+    font-size: 2rem;
+  }
+
+  .page-header p {
+    font-size: 1.1rem;
+  }
+
+  .contact-content {
+    padding: 40px 20px;
+  }
+
+  .contact-info-section h2,
+  .contact-form-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .contact-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 1.3rem;
+  }
+
+  .contact-text h3 {
+    font-size: 1.2rem;
+  }
+
+  .contact-text p {
+    font-size: 0.95rem;
+  }
+
+  .submit-button {
+    padding: 15px 30px;
+    font-size: 1rem;
+    width: 100%;
+  }
+
+  .map-section {
+    padding: 40px 20px;
+  }
+
+  .map-section h2 {
+    font-size: 2rem;
+  }
+
+  .map-placeholder {
+    height: 300px;
+  }
+
+  .map-icon {
+    font-size: 3.5rem;
+  }
+
+  .map-placeholder p {
+    font-size: 1.1rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .page-header {
+    padding: 50px 15px 30px;
+  }
+
+  .page-header h1 {
+    font-size: 1.6rem;
+    letter-spacing: 1px;
+  }
+
+  .page-header p {
+    font-size: 1rem;
+  }
+
+  .contact-content {
+    padding: 30px 15px;
+    gap: 50px;
+  }
+
+  .contact-info-section h2,
+  .contact-form-section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+  }
+
+  .contact-info-section > p {
+    font-size: 0.95rem;
+    margin-bottom: 30px;
+  }
+
+  .contact-details {
+    gap: 25px;
+  }
+
+  .contact-item {
+    gap: 15px;
+  }
+
+  .contact-icon {
+    width: 45px;
+    height: 45px;
+    font-size: 1.2rem;
+  }
+
+  .contact-text h3 {
+    font-size: 1.1rem;
+  }
+
+  .contact-text p {
+    font-size: 0.9rem;
+  }
+
+  .form-group {
+    gap: 20px;
+  }
+
+  .form-group label {
+    font-size: 0.95rem;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    padding: 12px;
+    font-size: 0.95rem;
+  }
+
+  .form-group textarea {
+    min-height: 120px;
+  }
+
+  .submit-button {
+    padding: 14px 25px;
+    font-size: 0.95rem;
+    width: 100%;
+    align-self: stretch;
+  }
+
+  .map-section {
+    padding: 30px 15px;
+  }
+
+  .map-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+  }
+
+  .map-placeholder {
+    height: 250px;
+  }
+
+  .map-icon {
+    font-size: 3rem;
+  }
+
+  .map-placeholder p {
+    font-size: 1rem;
+  }
+
+  .map-note {
+    font-size: 0.9rem !important;
+  }
+}

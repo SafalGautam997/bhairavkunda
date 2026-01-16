@@ -1,0 +1,667 @@
+.home {
+  width: 100%;
+}
+
+/* Hero Banner Section */
+.hero-banner {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  overflow: hidden;
+  margin-top: -70px;
+  padding-top: 70px;
+}
+
+@media screen and (max-width: 960px) {
+  .hero-banner {
+    margin-top: -70px;
+    padding-top: 70px;
+    height: 500px;
+  }
+}
+
+.banner-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.banner-placeholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    135deg,
+    var(--primary-dark) 0%,
+    var(--secondary-cyan) 100%
+  );
+}
+
+.banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    rgba(43, 43, 43, 0.3),
+    rgba(43, 43, 43, 0.6)
+  );
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: var(--white);
+  text-align: center;
+  padding: 20px;
+}
+
+.banner-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  letter-spacing: 3px;
+}
+
+.banner-subtitle {
+  font-size: 1.5rem;
+  font-weight: 400;
+  font-style: italic;
+}
+
+/* Find Our Source Section */
+.find-source-section {
+  background: linear-gradient(135deg, #1a4d73 0%, #2a6b99 100%);
+  padding: 80px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.video-container {
+  max-width: 800px;
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.intro-video {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.video-placeholder {
+  width: 100%;
+  height: 450px;
+  background: linear-gradient(135deg, #1a4d73 0%, #2a6b99 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: var(--white);
+}
+
+.video-placeholder-icon {
+  font-size: 5rem;
+  margin-bottom: 20px;
+  opacity: 0.5;
+}
+
+.video-placeholder p {
+  font-size: 1.2rem;
+}
+
+.source-content {
+  text-align: center;
+  color: var(--white);
+}
+
+.source-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+.cta-button {
+  background-color: #dc143c;
+  color: var(--white);
+  border: none;
+  padding: 15px 40px;
+  font-size: 1rem;
+  font-family: "Lora", serif;
+  font-weight: 600;
+  border-radius: 5px;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+.cta-button:hover {
+  background-color: #dc143c;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Section Containers */
+.section-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 80px 50px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  color: var(--primary-dark);
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.section-title.accent {
+  color: var(--secondary-cyan);
+}
+
+.section-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--text-gray);
+  text-align: justify;
+}
+
+.text-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.image-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.section-image {
+  width: 100%;
+  max-width: 500px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.placeholder-image {
+  width: 100%;
+  max-width: 500px;
+  height: 400px;
+  background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.placeholder-icon {
+  font-size: 8rem;
+  color: var(--secondary-cyan);
+  opacity: 0.3;
+}
+
+/* Who We Are Section */
+.who-we-are-section {
+  background-color: var(--white);
+}
+
+/* Special Water Section */
+.special-water-section {
+  background-color: #e8f4f8;
+  padding: 80px 50px;
+  text-align: center;
+}
+
+.features-grid {
+  max-width: 1400px;
+  margin: 50px auto 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.feature-card {
+  background-color: var(--white);
+  padding: 40px 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.feature-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 20px;
+  background-color: var(--primary-dark);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.8rem;
+  color: var(--white);
+}
+
+.feature-card h3 {
+  font-size: 1.3rem;
+  color: var(--primary-dark);
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.feature-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-gray);
+}
+
+/* Sustainability Section */
+.sustainability-section {
+  background-color: var(--light-gray);
+}
+
+/* Water Obsessed Section */
+.water-obsessed-section {
+  background-color: var(--primary-dark);
+  padding: 80px 50px;
+  color: var(--white);
+}
+
+.obsessed-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.obsessed-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+}
+
+.obsessed-content p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+/* Stories Section */
+.stories-section {
+  padding: 80px 50px;
+  background-color: var(--white);
+  text-align: center;
+}
+
+.stories-grid {
+  max-width: 1400px;
+  margin: 50px auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.story-card {
+  background-color: var(--light-gray);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.story-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.story-placeholder {
+  width: 100%;
+  height: 250px;
+  background: linear-gradient(135deg, #003366 0%, #0055a4 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.story-icon {
+  font-size: 5rem;
+  color: var(--white);
+  opacity: 0.5;
+}
+
+.story-card h3 {
+  padding: 25px;
+  font-size: 1.1rem;
+  color: var(--primary-dark);
+  font-weight: 600;
+}
+
+.view-all-button {
+  background-color: transparent;
+  color: var(--primary-dark);
+  border: 2px solid var(--primary-dark);
+  padding: 12px 35px;
+  font-size: 1rem;
+  font-family: "Lora", serif;
+  font-weight: 600;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 1px;
+  margin-top: 20px;
+}
+
+.view-all-button:hover {
+  background-color: var(--primary-dark);
+  color: var(--white);
+}
+
+/* Recruitment Section */
+.recruitment-section {
+  background-color: var(--secondary-cyan);
+  padding: 80px 50px;
+  color: var(--white);
+}
+
+.recruitment-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.recruitment-text h2 {
+  font-size: 2.5rem;
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+}
+
+.recruitment-text p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.recruitment-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.recruitment-icon {
+  font-size: 12rem;
+  color: var(--white);
+  opacity: 0.3;
+}
+
+/* Footer */
+.footer {
+  background-color: #001a33;
+  color: var(--white);
+  padding: 60px 50px 30px;
+}
+
+.footer-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 60px;
+  margin-bottom: 40px;
+}
+
+.footer-logo h3 {
+  font-size: 2rem;
+  letter-spacing: 2px;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.footer-column h4 {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: var(--white);
+}
+
+.footer-column ul {
+  list-style: none;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  font-size: 1rem;
+}
+
+.footer-column ul li a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-column ul li:hover,
+.footer-column ul li a:hover {
+  color: var(--secondary-cyan);
+}
+
+.footer-bottom {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding-top: 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  text-align: center;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1200px) {
+  .features-grid,
+  .stories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 968px) {
+  .section-container,
+  .recruitment-content {
+    grid-template-columns: 1fr;
+    padding: 60px 30px;
+  }
+
+  .banner-title {
+    font-size: 2.5rem;
+  }
+
+  .banner-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .features-grid,
+  .stories-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .footer-links {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .hero-banner {
+    height: 400px;
+    margin-top: -70px;
+    padding-top: 70px;
+  }
+
+  .banner-title {
+    font-size: 1.8rem;
+  }
+
+  .banner-subtitle {
+    font-size: 1rem;
+  }
+
+  .section-container,
+  .recruitment-content,
+  .special-water-section,
+  .water-obsessed-section,
+  .stories-section,
+  .find-products-section,
+  .footer {
+    padding: 40px 20px;
+  }
+
+  .section-title {
+    font-size: 1.6rem;
+  }
+
+  .section-text,
+  .obsessed-content p,
+  .recruitment-text p {
+    font-size: 1rem;
+  }
+
+  .placeholder-image {
+    height: 300px;
+  }
+
+  .section-image {
+    height: 300px;
+    max-width: 100%;
+  }
+
+  .placeholder-icon {
+    font-size: 5rem;
+  }
+
+  .find-source-section {
+    padding: 40px 15px;
+  }
+
+  .source-content h2 {
+    font-size: 1.8rem;
+  }
+
+  .cta-button {
+    padding: 12px 30px;
+    font-size: 0.9rem;
+  }
+
+  .video-placeholder {
+    height: 250px;
+  }
+
+  .feature-card {
+    padding: 30px 20px;
+  }
+
+  .feature-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 1.5rem;
+  }
+
+  .feature-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .feature-card p {
+    font-size: 0.95rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .hero-banner {
+    height: 300px;
+    margin-top: -60px;
+    padding-top: 60px;
+  }
+
+  .banner-image {
+    object-fit: cover;
+    object-position: center center;
+  }
+
+  .section-container,
+  .recruitment-content,
+  .special-water-section,
+  .water-obsessed-section,
+  .stories-section,
+  .find-products-section,
+  .footer {
+    padding: 30px 15px;
+  }
+
+  .section-title {
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+  }
+
+  .section-text {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .placeholder-image {
+    height: 200px;
+  }
+
+  .section-image {
+    height: 200px;
+    max-width: 100%;
+  }
+
+  .placeholder-icon {
+    font-size: 3.5rem;
+  }
+
+  .obsessed-content h2 {
+    font-size: 1.8rem;
+  }
+
+  .obsessed-content p {
+    font-size: 0.95rem;
+  }
+
+  .recruitment-text h2 {
+    font-size: 1.8rem;
+  }
+
+  .recruitment-icon {
+    font-size: 8rem;
+  }
+}
